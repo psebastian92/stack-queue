@@ -12,8 +12,7 @@ public class QueueEjemplo {
 
 	public static void main(String[] args) {
 		
-		// NOTA PARA ALUMNOS: Queue es una interfaz en Java. No podemos hacer 'new Queue()'.
-		// Usamos la clase 'LinkedList' que implementa los comportamientos de una cola.
+		// Declaramos una Cola (Queue) del tipo String.
 		Queue<String> filaReproduccion = ingresarCanciones();
 		
 		System.out.println("--- INICIO DEL REPRODUCTOR ---");

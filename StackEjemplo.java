@@ -23,7 +23,7 @@ public class StackEjemplo {
 		
 		// 3. Modificamos la pila pasándola como argumento.
 		// NOTA PARA ALUMNOS: Pasamos "pilaWeb" por referencia. El método modificará 
-		// este objeto directamente en la memoria, afectando a esta variable local del main.
+		// este objeto directamente en la memoria, afectando a esta estructura local del main.
 		quitarUltimoSitioWeb(pilaWeb);
 		
 		System.out.println("\n--- ESTADO FINAL ---");
